@@ -1,1 +1,1 @@
-# 
+Op 30 november heb ik, gezamelijk met mijn team, een sprint review gedaan bij onze opdrachtgever. Bij deze sprint review heb ik uitgelegd hoe ik middels een living styleguide een nieuwere versie heb gemaakt van mijn website.
